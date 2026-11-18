@@ -1,0 +1,634 @@
+<!DOCTYPE html>
+<!--
+  ============================================================================
+  DOVIMAR LOGISTICS · Landing page corporativa
+  ----------------------------------------------------------------------------
+  Estructura:  index.html · css/styles.css · js/main.js · img/
+
+  Contenido editable:
+    · Correo de contacto: busca y reemplaza "peter@admin.cl" (aparece en la
+      sección Contacto, el pie de página y la política de privacidad).
+    · Cifras de "Por qué elegirnos": son referenciales; reemplázalas por
+      datos reales antes de publicar.
+    · Redes sociales: reemplaza los href="#" del pie de página por las URL
+      reales de cada perfil.
+  ============================================================================
+-->
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light">
+  <title>DOVIMAR Logistics | Transporte y soluciones logísticas integrales</title>
+  <meta name="description" content="DOVIMAR LOGISTICS entrega soluciones logísticas y de transporte integrales, eficientes y confiables, adaptadas a las necesidades de cada cliente.">
+  <meta name="theme-color" content="#012e69">
+
+  <!-- Open Graph: vista previa al compartir el enlace en redes y mensajería -->
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_CL">
+  <meta property="og:site_name" content="DOVIMAR Logistics">
+  <meta property="og:title" content="DOVIMAR Logistics | Transporte y soluciones integrales">
+  <meta property="og:description" content="Soluciones logísticas y de transporte integrales, eficientes y confiables, adaptadas a las necesidades de cada cliente.">
+
+  <!-- Tipografías: Montserrat (títulos) + Inter (textos) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Montserrat:wght@600;700;800&display=swap">
+
+  <!-- Bootstrap 5 y Bootstrap Icons vía CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" integrity="sha384-CK2SzKma4jA5H/MXDUU7i1TqZlCFaD4T01vtyDFvPlD97JQyS+IsSh1nI2EFbpyk" crossorigin="anonymous">
+
+  <!-- Estilos propios: siempre después de Bootstrap para poder sobrescribirlo -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- Enlace de accesibilidad: permite saltar la navegación con el teclado -->
+  <a class="skip-link" href="#contenido">Saltar al contenido principal</a>
+
+  <!-- ==========================================================================
+       1. CABECERA FIJA / NAVBAR
+       ========================================================================== -->
+  <header class="site-header fixed-top" id="siteHeader">
+    <nav class="navbar navbar-expand-lg" aria-label="Navegación principal">
+      <div class="container">
+
+        <a class="navbar-brand" href="#inicio">
+          <img class="brand-logo" src="img/logo.jpeg" alt="DOVIMAR Logistics" width="1600" height="800">
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu"
+                aria-controls="mainMenu" aria-expanded="false" aria-label="Abrir o cerrar el menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="mainMenu">
+          <ul class="navbar-nav ms-auto">
+            <li class="nav-item"><a class="nav-link active" href="#inicio">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="#nosotros">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link" href="#servicios">Servicios</a></li>
+            <li class="nav-item"><a class="nav-link" href="#por-que-elegirnos">Por qué elegirnos</a></li>
+          </ul>
+          <a class="btn btn-dv-primary nav-cta" href="#contacto">Contáctanos</a>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+
+  <main id="contenido" tabindex="-1">
+
+    <!-- ========================================================================
+         2. HERO
+         ======================================================================== -->
+    <section class="hero" id="inicio" aria-labelledby="hero-title">
+      <div class="container">
+        <div class="row align-items-center gy-5">
+
+          <div class="col-lg-7">
+            <p class="hero-eyebrow">Transporte · Soluciones integrales</p>
+
+            <h1 class="hero-title" id="hero-title">
+              Logística integral, <span class="hero-title-accent">de origen a destino.</span>
+            </h1>
+
+            <p class="hero-lead">
+              Planificamos y coordinamos el transporte de tu carga con eficiencia, responsabilidad
+              y cumplimiento, con soluciones adaptadas a las necesidades de cada cliente.
+            </p>
+
+            <div class="hero-actions">
+              <a class="btn btn-dv-light btn-lg" href="#contacto">
+                Solicitar cotización <i class="bi bi-arrow-right" aria-hidden="true"></i>
+              </a>
+              <a class="btn btn-dv-outline-light btn-lg" href="#servicios">Ver servicios</a>
+            </div>
+
+            <ul class="hero-highlights">
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Soluciones a la medida</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Cumplimiento de plazos</li>
+              <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Atención personalizada</li>
+            </ul>
+          </div>
+
+          <!-- Ilustración decorativa: rutas sobre un globo (SVG en línea, sin imágenes externas) -->
+          <div class="col-lg-5 d-none d-lg-block">
+            <svg class="hero-graphic" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+              <defs>
+                <radialGradient id="hgGlow" cx="50%" cy="50%" r="50%">
+                  <stop offset="0" stop-color="#0095e6" stop-opacity=".34"/>
+                  <stop offset=".65" stop-color="#0079d3" stop-opacity=".08"/>
+                  <stop offset="1" stop-color="#0079d3" stop-opacity="0"/>
+                </radialGradient>
+                <linearGradient id="hgRoute" x1="150" y1="345" x2="385" y2="175" gradientUnits="userSpaceOnUse">
+                  <stop offset="0" stop-color="#0095e6"/>
+                  <stop offset="1" stop-color="#bfe6ff"/>
+                </linearGradient>
+              </defs>
+
+              <!-- Halo de luz -->
+              <circle cx="260" cy="260" r="258" fill="url(#hgGlow)"/>
+
+              <!-- Globo: contorno, paralelos y meridianos -->
+              <g class="hg-grid">
+                <circle cx="260" cy="260" r="200"/>
+                <ellipse cx="260" cy="260" rx="200" ry="44"/>
+                <ellipse cx="260" cy="160" rx="173" ry="34"/>
+                <ellipse cx="260" cy="360" rx="173" ry="34"/>
+                <ellipse cx="260" cy="90" rx="105" ry="20"/>
+                <ellipse cx="260" cy="430" rx="105" ry="20"/>
+                <ellipse cx="260" cy="260" rx="70" ry="200"/>
+                <ellipse cx="260" cy="260" rx="140" ry="200"/>
+                <path d="M260 60v400"/>
+              </g>
+
+              <!-- Rutas secundarias -->
+              <g class="hg-routes-muted">
+                <path d="M150 345C226 412 330 400 396 330"/>
+                <path d="M206 168C262 128 330 132 385 175"/>
+                <path d="M396 330C430 280 424 220 385 175"/>
+              </g>
+
+              <!-- Ruta principal: origen → destino -->
+              <path class="hg-route-glow" d="M150 345C186 236 282 160 385 175"/>
+              <path class="hg-route" stroke="url(#hgRoute)" d="M150 345C186 236 282 160 385 175"/>
+
+              <!-- Nodos intermedios -->
+              <circle class="hg-node-muted" cx="206" cy="168" r="4.5"/>
+              <circle class="hg-node-muted" cx="396" cy="330" r="4.5"/>
+
+              <!-- Nodo de origen -->
+              <circle class="hg-pulse" cx="150" cy="345" r="16"/>
+              <circle class="hg-dot" cx="150" cy="345" r="7"/>
+
+              <!-- Nodo de destino -->
+              <circle class="hg-pulse hg-pulse--late" cx="385" cy="175" r="16"/>
+              <circle class="hg-dot hg-dot--accent" cx="385" cy="175" r="7"/>
+
+              <!-- Carga en movimiento a lo largo de la ruta principal -->
+              <circle class="hg-mover" r="5">
+                <animateMotion dur="5s" repeatCount="indefinite" path="M150 345C186 236 282 160 385 175"/>
+                <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="5s" repeatCount="indefinite"/>
+              </circle>
+
+              <!-- Etiquetas -->
+              <g class="hg-label" transform="translate(98 374)">
+                <rect width="104" height="36" rx="18"/>
+                <text x="52" y="23" text-anchor="middle">Origen</text>
+              </g>
+              <g class="hg-label" transform="translate(333 114)">
+                <rect width="104" height="36" rx="18"/>
+                <text x="52" y="23" text-anchor="middle">Destino</text>
+              </g>
+            </svg>
+          </div>
+
+        </div>
+      </div>
+
+      <!-- Olas inferiores: evocan el logotipo y hacen la transición hacia la siguiente sección -->
+      <div class="hero-waves" aria-hidden="true">
+        <svg viewBox="0 0 1440 120" preserveAspectRatio="none" focusable="false">
+          <path fill="#0095e6" fill-opacity=".14" d="M0 52C200 92 400 100 640 74S1100 22 1280 40c70 7 120 18 160 26v54H0Z"/>
+          <path fill="#0079d3" fill-opacity=".22" d="M0 84c240-30 480-34 720-10s480 30 720 4v42H0Z"/>
+          <path fill="none" stroke="#0095e6" stroke-opacity=".55" stroke-width="2" vector-effect="non-scaling-stroke" d="M0 70c240-34 520-40 760-14s460 34 680 8"/>
+          <path fill="#fefefe" d="M0 100c260-18 520-22 760-6s480 18 680 2v24H0Z"/>
+        </svg>
+      </div>
+    </section>
+
+
+    <!-- ========================================================================
+         3. QUIÉNES SOMOS
+         ======================================================================== -->
+    <section class="section" id="nosotros" aria-labelledby="about-title">
+      <div class="container">
+        <div class="row gy-5 gx-lg-5 align-items-center">
+
+          <!-- Presentación + esencia -->
+          <div class="col-lg-5">
+            <p class="eyebrow">Quiénes somos</p>
+            <h2 class="section-title" id="about-title">Un socio logístico comprometido con tu operación</h2>
+            <p>
+              <strong>DOVIMAR LOGISTICS</strong> es una empresa de transporte y soluciones logísticas
+              integrales. Acompañamos a nuestros clientes en cada etapa de su cadena logística, con un
+              servicio cercano, responsable y adaptado a los requerimientos de cada operación.
+            </p>
+            <p>
+              Trabajamos con foco en la excelencia operacional y en la construcción de relaciones de
+              largo plazo, basadas en la confianza y en el cumplimiento de cada compromiso.
+            </p>
+
+            <div class="essence-card">
+              <h3 class="essence-label">Nuestra esencia</h3>
+              <p class="essence-title">Eficiencia</p>
+              <p class="essence-text">Soluciones oportunas y efectivas.</p>
+            </div>
+          </div>
+
+          <!-- Misión y visión -->
+          <div class="col-lg-7">
+            <article class="mv-card">
+              <div class="mv-icon" aria-hidden="true"><i class="bi bi-compass"></i></div>
+              <div>
+                <h3 class="mv-title">Nuestra misión</h3>
+                <p>
+                  En DOVIMAR LOGISTICS trabajamos para entregar soluciones logísticas y de transporte
+                  integrales, eficientes y confiables, adaptadas a las necesidades de cada cliente.
+                  Nos comprometemos con la excelencia operacional, la responsabilidad y el cumplimiento,
+                  conectando oportunidades y facilitando cada etapa de la cadena logística.
+                </p>
+              </div>
+            </article>
+
+            <article class="mv-card">
+              <div class="mv-icon" aria-hidden="true"><i class="bi bi-eye"></i></div>
+              <div>
+                <h3 class="mv-title">Nuestra visión</h3>
+                <p>
+                  Ser una empresa reconocida en el sector logístico por la calidad de nuestros servicios,
+                  la confianza de nuestros clientes y nuestra capacidad de entregar soluciones innovadoras.
+                  Aspiramos a crecer de manera sostenible, consolidando relaciones estratégicas y
+                  convirtiéndonos en un socio confiable para el desarrollo y la gestión logística de
+                  nuestros clientes.
+                </p>
+              </div>
+            </article>
+          </div>
+
+        </div>
+
+        <!-- Nuestros valores: una fila, ícono sobre el título (referencia: img/valores.jpeg) -->
+        <div class="values">
+          <h3 class="values-title">Nuestros valores</h3>
+          <div class="row row-cols-3 g-0">
+            <div class="col value">
+              <i class="bi bi-shield-check value-icon" aria-hidden="true"></i>
+              <h4 class="value-name">Confianza</h4>
+              <p class="value-text">Compromiso en cada servicio.</p>
+            </div>
+            <div class="col value">
+              <i class="bi bi-bullseye value-icon" aria-hidden="true"></i>
+              <h4 class="value-name">Eficiencia</h4>
+              <p class="value-text">Soluciones oportunas y efectivas.</p>
+            </div>
+            <div class="col value">
+              <i class="bi bi-graph-up-arrow value-icon" aria-hidden="true"></i>
+              <h4 class="value-name">Excelencia</h4>
+              <p class="value-text">Mejora continua y calidad.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================================================
+         4. SERVICIOS
+         ======================================================================== -->
+    <section class="section section-tint" id="servicios" aria-labelledby="services-title">
+      <div class="container">
+
+        <header class="section-header">
+          <p class="eyebrow">Servicios</p>
+          <h2 class="section-title" id="services-title">Soluciones para cada etapa de tu cadena logística</h2>
+          <p class="section-lead">
+            Diseñamos cada servicio a partir de los requerimientos de tu operación, con foco en la
+            eficiencia, la seguridad de la carga y el cumplimiento de los plazos.
+          </p>
+        </header>
+
+        <div class="row g-4">
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <span class="service-num" aria-hidden="true">01</span>
+              <div class="service-icon" aria-hidden="true"><i class="bi bi-truck"></i></div>
+              <h3 class="service-title">Transporte de carga</h3>
+              <p class="service-text">Traslado terrestre de mercancías con planificación de rutas, cumplimiento de plazos y manejo responsable de cada envío.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <span class="service-num" aria-hidden="true">02</span>
+              <div class="service-icon" aria-hidden="true"><i class="bi bi-water"></i></div>
+              <h3 class="service-title">Logística marítima</h3>
+              <p class="service-text">Coordinación de embarques y operaciones portuarias para el movimiento eficiente de contenedores y carga general.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <span class="service-num" aria-hidden="true">03</span>
+              <div class="service-icon" aria-hidden="true"><i class="bi bi-box-seam"></i></div>
+              <h3 class="service-title">Almacenaje y distribución</h3>
+              <p class="service-text">Recepción, resguardo y despacho de mercancías, con distribución oportuna hacia tus clientes y puntos de venta.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <span class="service-num" aria-hidden="true">04</span>
+              <div class="service-icon" aria-hidden="true"><i class="bi bi-globe-americas"></i></div>
+              <h3 class="service-title">Comercio exterior</h3>
+              <p class="service-text">Apoyo en la coordinación de importaciones y exportaciones, conectando tu carga con mercados nacionales e internacionales.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <span class="service-num" aria-hidden="true">05</span>
+              <div class="service-icon" aria-hidden="true"><i class="bi bi-geo-alt"></i></div>
+              <h3 class="service-title">Coordinación y seguimiento</h3>
+              <p class="service-text">Control de cada etapa del servicio y comunicación permanente, para que siempre conozcas el estado de tu carga.</p>
+            </article>
+          </div>
+
+          <div class="col-md-6 col-lg-4">
+            <article class="service-card">
+              <span class="service-num" aria-hidden="true">06</span>
+              <div class="service-icon" aria-hidden="true"><i class="bi bi-diagram-3"></i></div>
+              <h3 class="service-title">Asesoría logística</h3>
+              <p class="service-text">Análisis de tu operación y diseño de soluciones integrales que optimizan tiempos, recursos y costos.</p>
+            </article>
+          </div>
+        </div>
+
+        <p class="services-cta">
+          ¿Necesitas una solución a la medida?
+          <a href="#contacto">Cuéntanos tu requerimiento <i class="bi bi-arrow-right" aria-hidden="true"></i></a>
+        </p>
+
+      </div>
+    </section>
+
+
+    <!-- ========================================================================
+         5. POR QUÉ ELEGIRNOS / INDICADORES DE CONFIANZA
+         ======================================================================== -->
+    <section class="section section-dark" id="por-que-elegirnos" aria-labelledby="why-title">
+      <div class="container">
+        <div class="row gy-5 gx-lg-5 align-items-center">
+
+          <!-- Pilares -->
+          <div class="col-lg-6">
+            <p class="eyebrow">Por qué elegirnos</p>
+            <h2 class="section-title" id="why-title">Respaldo, cumplimiento y cercanía en cada servicio</h2>
+            <p class="section-lead">
+              Nuestro compromiso es que tu carga llegue a destino de forma segura y oportuna, con la
+              tranquilidad de contar con un socio logístico confiable.
+            </p>
+
+            <ul class="pillars">
+              <li class="pillar">
+                <span class="pillar-icon" aria-hidden="true"><i class="bi bi-award"></i></span>
+                <div>
+                  <h3 class="pillar-title">Excelencia operacional</h3>
+                  <p>Procesos ordenados y controlados en cada etapa del servicio.</p>
+                </div>
+              </li>
+              <li class="pillar">
+                <span class="pillar-icon" aria-hidden="true"><i class="bi bi-clock-history"></i></span>
+                <div>
+                  <h3 class="pillar-title">Cumplimiento</h3>
+                  <p>Respetamos los plazos y compromisos acordados.</p>
+                </div>
+              </li>
+              <li class="pillar">
+                <span class="pillar-icon" aria-hidden="true"><i class="bi bi-sliders"></i></span>
+                <div>
+                  <h3 class="pillar-title">Soluciones a la medida</h3>
+                  <p>Adaptamos cada servicio a las necesidades de tu operación.</p>
+                </div>
+              </li>
+              <li class="pillar">
+                <span class="pillar-icon" aria-hidden="true"><i class="bi bi-people"></i></span>
+                <div>
+                  <h3 class="pillar-title">Atención cercana</h3>
+                  <p>Comunicación directa y permanente con nuestro equipo.</p>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <!-- Indicadores.
+               ⚠️ CIFRAS REFERENCIALES: reemplazar por datos reales de la empresa antes de publicar. -->
+          <div class="col-lg-6">
+            <div class="row g-3 g-md-4 stats">
+              <div class="col-6">
+                <div class="stat">
+                  <p class="stat-value"><span class="stat-sign">+</span>10</p>
+                  <p class="stat-label">Años de experiencia</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat">
+                  <p class="stat-value"><span class="stat-sign">+</span>250</p>
+                  <p class="stat-label">Clientes satisfechos</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat">
+                  <p class="stat-value"><span class="stat-sign">+</span>5.000</p>
+                  <p class="stat-label">Operaciones exitosas</p>
+                </div>
+              </div>
+              <div class="col-6">
+                <div class="stat">
+                  <p class="stat-value">24/7</p>
+                  <p class="stat-label">Seguimiento y soporte</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+
+    <!-- ========================================================================
+         6. CONTACTO
+         ======================================================================== -->
+    <section class="section" id="contacto" aria-labelledby="contact-title">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-icon" aria-hidden="true"><i class="bi bi-envelope-paper"></i></div>
+
+          <p class="eyebrow">Contacto</p>
+          <h2 class="section-title" id="contact-title">Hablemos de tu próxima operación</h2>
+          <p class="section-lead">
+            Cuéntanos qué necesitas y nuestro equipo te responderá a la brevedad con una propuesta
+            a la medida de tu empresa.
+          </p>
+
+          <!-- Botón principal de contacto: abre el cliente de correo con el asunto prellenado -->
+          <a class="btn btn-dv-primary btn-lg contact-btn"
+             href="mailto:peter@admin.cl?subject=Solicitud%20de%20informaci%C3%B3n%20-%20DOVIMAR%20Logistics">
+            <i class="bi bi-envelope" aria-hidden="true"></i> Escríbenos un correo
+          </a>
+
+          <p class="contact-alt">
+            O escríbenos directamente a <a href="mailto:peter@admin.cl">peter@admin.cl</a>
+          </p>
+
+          <!-- Líneas onduladas decorativas -->
+          <svg class="contact-waves" viewBox="0 0 920 120" preserveAspectRatio="none" fill="none" stroke-width="2" aria-hidden="true" focusable="false">
+            <path d="M0 78c180-40 360-42 520-12s300 34 400 4" stroke="#0095e6" stroke-opacity=".3" vector-effect="non-scaling-stroke"/>
+            <path d="M0 100c200-30 380-32 540-10s300 26 380 2" stroke="#0079d3" stroke-opacity=".2" vector-effect="non-scaling-stroke"/>
+          </svg>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ==========================================================================
+       7. PIE DE PÁGINA
+       ========================================================================== -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row gy-5 footer-top">
+
+        <!-- Marca y redes sociales -->
+        <div class="col-lg-4">
+          <a class="footer-brand" href="#inicio">
+            <img class="footer-logo" src="img/logo.jpeg" alt="DOVIMAR Logistics" width="1600" height="800" loading="lazy">
+          </a>
+          <p class="footer-about">
+            Transporte y soluciones logísticas integrales, eficientes y confiables, adaptadas a las
+            necesidades de cada cliente.
+          </p>
+          <!-- Reemplazar los href="#" por las URL reales de cada perfil -->
+          <ul class="social" aria-label="Redes sociales">
+            <li><a href="#" aria-label="LinkedIn de DOVIMAR Logistics"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
+            <li><a href="#" aria-label="Instagram de DOVIMAR Logistics"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
+            <li><a href="#" aria-label="Facebook de DOVIMAR Logistics"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
+          </ul>
+        </div>
+
+        <!-- Enlaces de interés -->
+        <div class="col-6 col-md-4 col-lg-2">
+          <h2 class="footer-heading">Enlaces de interés</h2>
+          <ul class="footer-links">
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#nosotros">Quiénes somos</a></li>
+            <li><a href="#servicios">Servicios</a></li>
+            <li><a href="#por-que-elegirnos">Por qué elegirnos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Servicios -->
+        <div class="col-6 col-md-4 col-lg-3">
+          <h2 class="footer-heading">Servicios</h2>
+          <ul class="footer-links">
+            <li><a href="#servicios">Transporte de carga</a></li>
+            <li><a href="#servicios">Logística marítima</a></li>
+            <li><a href="#servicios">Almacenaje y distribución</a></li>
+            <li><a href="#servicios">Comercio exterior</a></li>
+            <li><a href="#servicios">Coordinación y seguimiento</a></li>
+            <li><a href="#servicios">Asesoría logística</a></li>
+          </ul>
+        </div>
+
+        <!-- Contacto -->
+        <div class="col-md-4 col-lg-3">
+          <h2 class="footer-heading">Contacto</h2>
+          <p class="footer-contact">
+            <i class="bi bi-envelope" aria-hidden="true"></i>
+            <a href="mailto:peter@admin.cl">peter@admin.cl</a>
+          </p>
+          <p class="footer-note">Escríbenos y te responderemos a la brevedad.</p>
+          <a class="btn btn-dv-outline-light btn-sm" href="#contacto">Contáctanos</a>
+        </div>
+
+      </div>
+
+      <!-- Barra inferior: derechos y avisos legales -->
+      <div class="footer-bottom">
+        <p class="mb-0">© <span id="currentYear">2026</span> DOVIMAR LOGISTICS. Todos los derechos reservados.</p>
+        <ul class="footer-legal">
+          <li><button type="button" class="link-button" data-bs-toggle="modal" data-bs-target="#modalAvisoLegal">Aviso legal</button></li>
+          <li><button type="button" class="link-button" data-bs-toggle="modal" data-bs-target="#modalPrivacidad">Política de privacidad</button></li>
+          <li><a class="back-to-top" href="#inicio">Volver arriba <i class="bi bi-arrow-up" aria-hidden="true"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+
+  <!-- ==========================================================================
+       MODALES LEGALES
+       Texto referencial: debe ser revisado y validado por la asesoría legal de la empresa.
+       ========================================================================== -->
+  <div class="modal fade" id="modalAvisoLegal" tabindex="-1" aria-labelledby="modalAvisoLegalTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="modalAvisoLegalTitle">Aviso legal</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <h3>Titularidad del sitio</h3>
+          <p>Este sitio web es propiedad de DOVIMAR LOGISTICS y tiene por finalidad informar sobre la empresa y los servicios que ofrece.</p>
+          <h3>Propiedad intelectual</h3>
+          <p>Los textos, logotipos, imágenes y demás elementos de este sitio están protegidos por la normativa de propiedad intelectual e industrial. No se permite su reproducción total o parcial sin autorización previa y por escrito.</p>
+          <h3>Alcance de la información</h3>
+          <p>La información publicada tiene carácter referencial y puede actualizarse sin previo aviso. Las condiciones específicas de cada servicio se acuerdan directamente con cada cliente.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-dv-primary" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal fade" id="modalPrivacidad" tabindex="-1" aria-labelledby="modalPrivacidadTitle" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable">
+      <div class="modal-content">
+        <div class="modal-header">
+          <h2 class="modal-title" id="modalPrivacidadTitle">Política de privacidad</h2>
+          <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Cerrar"></button>
+        </div>
+        <div class="modal-body">
+          <h3>Datos que recibimos</h3>
+          <p>Este sitio no utiliza formularios ni almacena datos personales. Solo recibimos la información que decidas enviarnos por correo electrónico.</p>
+          <h3>Uso de la información</h3>
+          <p>Los datos que nos envíes se utilizarán exclusivamente para responder tu solicitud y entregarte información sobre nuestros servicios. No serán cedidos a terceros sin tu consentimiento, salvo obligación legal.</p>
+          <h3>Servicios externos</h3>
+          <p>Para mostrar tipografías y estilos, el sitio carga recursos desde Google Fonts y jsDelivr.</p>
+          <h3>Tus derechos</h3>
+          <p>Puedes solicitar el acceso, la rectificación o la eliminación de tus datos escribiéndonos a <a href="mailto:peter@admin.cl">peter@admin.cl</a>.</p>
+        </div>
+        <div class="modal-footer">
+          <button type="button" class="btn btn-dv-primary" data-bs-dismiss="modal">Entendido</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+
+  <!-- Filtro SVG: genera una versión blanca del logo (sin fondo) para el pie de página oscuro,
+       a partir del mismo archivo img/logo.jpeg. -->
+  <svg class="svg-defs" width="0" height="0" aria-hidden="true" focusable="false">
+    <!-- x/y/width/height limitan el filtro al tamaño exacto de la imagen.
+         Matriz: color final blanco; opacidad = inversa de la luminosidad
+         (el fondo blanco se vuelve transparente y el azul, blanco sólido). -->
+    <filter id="logo-knockout" x="0" y="0" width="1" height="1" color-interpolation-filters="sRGB">
+      <feColorMatrix type="matrix" values="0 0 0 0 1
+                                           0 0 0 0 1
+                                           0 0 0 0 1
+                                           -0.2806 -0.9441 -0.0953 1.25 0"/>
+    </filter>
+  </svg>
+
+
+  <!-- Scripts: Bootstrap (menú colapsable y modales) + funcionalidades propias -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
