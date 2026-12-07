@@ -16,23 +16,21 @@ Requiere conexión a internet para cargar Bootstrap, Bootstrap Icons y las tipog
 index.html        Marcado y contenido de todas las secciones
 css/styles.css    Identidad visual: paleta, tipografía y componentes
 js/main.js        Cabecera al hacer scroll, cierre del menú móvil, enlace activo y año del pie
+img/banner.jpeg   Imagen de fondo de la sección principal (hero)
 img/logo.jpeg     Logotipo (se recorta y se invierte a blanco con CSS, sin editar el archivo)
 img/valores.jpeg  Referencia visual de la fila de valores (no se muestra en el sitio)
 ```
 
 ## Antes de publicar
 
-- [ ] **Correo de contacto**: reemplazar `peter@admin.cl` (temporal) en `index.html`. Aparece en
-      Contacto, en el pie de página y en la política de privacidad.
-- [ ] **Cifras de "Por qué elegirnos"** (+10, +250, +5.000, 24/7): son referenciales; reemplazarlas
-      por datos reales de la empresa.
+- [OK] **Correo de contacto**: reemplazar `peter@admin.cl` (temporal) en `index.html`. Aparece en Contacto, en el pie de página y en la política de privacidad.
 - [ ] **Servicios**: validar con la empresa los seis servicios y sus descripciones.
 - [ ] **Redes sociales**: reemplazar los `href="#"` del pie de página por las URL reales.
-- [ ] **Textos legales**: el aviso legal y la política de privacidad son referenciales; deben
-      validarse con asesoría legal.
+- [ ] **Textos legales**: el aviso legal y la política de privacidad son referenciales; deben validarse con asesoría legal.
 - [ ] **Favicon**: agregar un isotipo cuadrado (por ejemplo `img/favicon.png`) y enlazarlo en el `<head>`.
+- [ ] **Current Year**: hacer que el año se actualize automaticamente.
 
 ## Personalización
 
 - **Colores y tipografías**: variables al inicio de `css/styles.css` (`--dv-navy`, `--dv-blue`, `--dv-sky`…).
-- **Foto de fondo en el hero**: ver el comentario dentro de la regla `.hero` en `css/styles.css`.
+- **Fondo del hero**: se cambia reemplazando `img/banner.jpeg`; la intensidad del velo azul se ajusta en la regla `.hero` de `css/styles.css`.

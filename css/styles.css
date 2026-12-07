@@ -391,26 +391,30 @@ main:focus { outline: none; }
   padding: calc(var(--dv-header-h) + clamp(2.5rem, 2rem + 3vw, 4.5rem)) 0 clamp(7rem, 5rem + 7vw, 11rem);
   color: rgba(255, 255, 255, .8);
   background-color: var(--dv-navy);
+  /* Imagen de fondo (img/banner.jpeg) con un velo azul corporativo:
+     opaco a la izquierda para dar legibilidad al texto y transparente a la
+     derecha para dejar ver el barco, el camión y el puerto. */
   background-image:
-    radial-gradient(52rem 34rem at 92% 12%, rgba(0, 149, 230, .30), transparent 62%),
-    radial-gradient(44rem 30rem at -4% 96%, rgba(0, 121, 211, .28), transparent 62%),
-    linear-gradient(155deg, var(--dv-navy) 0%, var(--dv-navy-2) 45%, var(--dv-navy-deep) 100%);
-  /* Para usar una fotografía corporativa de fondo, agrégala en img/ y reemplaza
-     la última capa por: linear-gradient(155deg, rgba(1,46,105,.92), rgba(1,28,66,.85)),
-     url("../img/hero.jpg") center / cover no-repeat; */
+    linear-gradient(90deg,
+      rgb(1, 46, 105) 0%,
+      rgb(1, 46, 105) 40%,
+      rgba(1, 46, 105, .85) 52%,
+      rgba(1, 45, 102, .45) 68%,
+      rgba(1, 28, 66, .12) 100%),
+    url("../img/banner.jpeg");
+  background-position: center, right center;
+  background-size: cover, cover;
+  background-repeat: no-repeat;
 }
 
-/* Trama de puntos muy sutil para dar textura */
-.hero::before {
-  content: "";
-  position: absolute;
-  inset: 0;
-  z-index: -1;
-  pointer-events: none;
-  background-image: radial-gradient(rgba(255, 255, 255, .09) 1px, transparent 1.2px);
-  background-size: 26px 26px;
-  -webkit-mask-image: radial-gradient(ellipse 70% 60% at 72% 40%, #000 10%, transparent 75%);
-          mask-image: radial-gradient(ellipse 70% 60% at 72% 40%, #000 10%, transparent 75%);
+/* Tablet y móvil: el texto ocupa todo el ancho, el velo pasa a ser uniforme */
+@media (max-width: 991.98px) {
+  .hero {
+    background-image:
+      linear-gradient(180deg, rgba(1, 46, 105, .9) 0%, rgba(1, 28, 66, .82) 100%),
+      url("../img/banner.jpeg");
+    background-position: center, 75% center;
+  }
 }
 
 .hero > .container {
@@ -500,83 +504,6 @@ main:focus { outline: none; }
   }
 
   .hero-actions .btn { width: 100%; }
-}
-
-/* --- Ilustración SVG del hero --- */
-.hero-graphic {
-  display: block;
-  width: 100%;
-  max-width: 520px;
-  height: auto;
-  margin-left: auto;
-}
-
-.hg-grid {
-  stroke: #fff;
-  stroke-opacity: .12;
-  stroke-width: 1;
-}
-
-.hg-routes-muted {
-  stroke: var(--dv-sky-light);
-  stroke-opacity: .4;
-  stroke-width: 1.5;
-  stroke-linecap: round;
-  stroke-dasharray: 3 7;
-}
-
-.hg-route-glow {
-  stroke: var(--dv-sky);
-  stroke-opacity: .22;
-  stroke-width: 10;
-  stroke-linecap: round;
-}
-
-.hg-route {
-  stroke-width: 2.5;
-  stroke-linecap: round;
-}
-
-.hg-node-muted {
-  fill: var(--dv-sky-light);
-  fill-opacity: .75;
-}
-
-.hg-dot { fill: #fff; }
-
-.hg-dot--accent {
-  fill: var(--dv-sky);
-  stroke: #fff;
-  stroke-width: 2.5;
-}
-
-.hg-pulse {
-  fill: rgba(0, 149, 230, .18);
-  stroke: rgba(127, 202, 246, .55);
-  stroke-width: 1;
-  transform-box: fill-box;
-  transform-origin: center;
-  animation: hg-pulse 2.8s var(--dv-ease) infinite;
-}
-.hg-pulse--late { animation-delay: 1.4s; }
-
-@keyframes hg-pulse {
-  0%   { transform: scale(.55); opacity: .9; }
-  100% { transform: scale(1.9);  opacity: 0; }
-}
-
-.hg-mover { fill: #fff; }
-
-.hg-label rect {
-  fill: rgba(255, 255, 255, .08);
-  stroke: rgba(255, 255, 255, .24);
-}
-.hg-label text {
-  font-family: var(--dv-font-body);
-  font-size: 14px;
-  font-weight: 600;
-  letter-spacing: .04em;
-  fill: #fff;
 }
 
 /* --- Olas inferiores --- */
@@ -863,6 +790,10 @@ main:focus { outline: none; }
   list-style: none;
 }
 
+@media (min-width: 992px) {
+  .pillars { margin-top: 0; gap: 2.25rem 2.5rem; }
+}
+
 .pillar {
   display: flex;
   gap: 1rem;
@@ -896,38 +827,6 @@ main:focus { outline: none; }
 @media (max-width: 575.98px) {
   .pillars { grid-template-columns: 1fr; }
 }
-
-/* Indicadores */
-.stat {
-  height: 100%;
-  padding: clamp(1.5rem, 1rem + 2vw, 2.25rem);
-  background: linear-gradient(160deg, rgba(255, 255, 255, .09), rgba(255, 255, 255, .03));
-  border: 1px solid rgba(255, 255, 255, .12);
-  border-radius: var(--dv-radius-lg);
-}
-
-.stat-value {
-  margin-bottom: .75rem;
-  font-family: var(--dv-font-heading);
-  font-size: clamp(2.1rem, 1.5rem + 2.4vw, 3.25rem);
-  font-weight: 800;
-  line-height: 1;
-  letter-spacing: -.02em;
-  color: #fff;
-}
-.stat-sign { color: var(--dv-sky); }
-
-.stat-label {
-  margin: 0;
-  font-size: .95rem;
-  color: rgba(255, 255, 255, .75);
-}
-
-/* Escritorio: columnas de indicadores escalonadas */
-@media (min-width: 992px) {
-  .stats > :nth-child(even) { transform: translateY(2.25rem); }
-}
-
 
 /* 09. CONTACTO
    ========================================================================== */
@@ -1173,7 +1072,4 @@ main:focus { outline: none; }
     transition-duration: .01ms !important;
     scroll-behavior: auto !important;
   }
-
-  .hg-pulse,
-  .hg-mover { display: none; }
 }

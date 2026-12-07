@@ -6,10 +6,8 @@
   Estructura:  index.html · css/styles.css · js/main.js · img/
 
   Contenido editable:
-    · Correo de contacto: busca y reemplaza "peter@admin.cl" (aparece en la
+    · Correo de contacto: busca y reemplaza "vdonoso@dovimar.cl" (aparece en la
       sección Contacto, el pie de página y la política de privacidad).
-    · Cifras de "Por qué elegirnos": son referenciales; reemplázalas por
-      datos reales antes de publicar.
     · Redes sociales: reemplaza los href="#" del pie de página por las URL
       reales de cada perfil.
   ============================================================================
@@ -111,78 +109,6 @@
               <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Cumplimiento de plazos</li>
               <li><i class="bi bi-check2-circle" aria-hidden="true"></i> Atención personalizada</li>
             </ul>
-          </div>
-
-          <!-- Ilustración decorativa: rutas sobre un globo (SVG en línea, sin imágenes externas) -->
-          <div class="col-lg-5 d-none d-lg-block">
-            <svg class="hero-graphic" viewBox="0 0 520 520" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
-              <defs>
-                <radialGradient id="hgGlow" cx="50%" cy="50%" r="50%">
-                  <stop offset="0" stop-color="#0095e6" stop-opacity=".34"/>
-                  <stop offset=".65" stop-color="#0079d3" stop-opacity=".08"/>
-                  <stop offset="1" stop-color="#0079d3" stop-opacity="0"/>
-                </radialGradient>
-                <linearGradient id="hgRoute" x1="150" y1="345" x2="385" y2="175" gradientUnits="userSpaceOnUse">
-                  <stop offset="0" stop-color="#0095e6"/>
-                  <stop offset="1" stop-color="#bfe6ff"/>
-                </linearGradient>
-              </defs>
-
-              <!-- Halo de luz -->
-              <circle cx="260" cy="260" r="258" fill="url(#hgGlow)"/>
-
-              <!-- Globo: contorno, paralelos y meridianos -->
-              <g class="hg-grid">
-                <circle cx="260" cy="260" r="200"/>
-                <ellipse cx="260" cy="260" rx="200" ry="44"/>
-                <ellipse cx="260" cy="160" rx="173" ry="34"/>
-                <ellipse cx="260" cy="360" rx="173" ry="34"/>
-                <ellipse cx="260" cy="90" rx="105" ry="20"/>
-                <ellipse cx="260" cy="430" rx="105" ry="20"/>
-                <ellipse cx="260" cy="260" rx="70" ry="200"/>
-                <ellipse cx="260" cy="260" rx="140" ry="200"/>
-                <path d="M260 60v400"/>
-              </g>
-
-              <!-- Rutas secundarias -->
-              <g class="hg-routes-muted">
-                <path d="M150 345C226 412 330 400 396 330"/>
-                <path d="M206 168C262 128 330 132 385 175"/>
-                <path d="M396 330C430 280 424 220 385 175"/>
-              </g>
-
-              <!-- Ruta principal: origen → destino -->
-              <path class="hg-route-glow" d="M150 345C186 236 282 160 385 175"/>
-              <path class="hg-route" stroke="url(#hgRoute)" d="M150 345C186 236 282 160 385 175"/>
-
-              <!-- Nodos intermedios -->
-              <circle class="hg-node-muted" cx="206" cy="168" r="4.5"/>
-              <circle class="hg-node-muted" cx="396" cy="330" r="4.5"/>
-
-              <!-- Nodo de origen -->
-              <circle class="hg-pulse" cx="150" cy="345" r="16"/>
-              <circle class="hg-dot" cx="150" cy="345" r="7"/>
-
-              <!-- Nodo de destino -->
-              <circle class="hg-pulse hg-pulse--late" cx="385" cy="175" r="16"/>
-              <circle class="hg-dot hg-dot--accent" cx="385" cy="175" r="7"/>
-
-              <!-- Carga en movimiento a lo largo de la ruta principal -->
-              <circle class="hg-mover" r="5">
-                <animateMotion dur="5s" repeatCount="indefinite" path="M150 345C186 236 282 160 385 175"/>
-                <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;.12;.88;1" dur="5s" repeatCount="indefinite"/>
-              </circle>
-
-              <!-- Etiquetas -->
-              <g class="hg-label" transform="translate(98 374)">
-                <rect width="104" height="36" rx="18"/>
-                <text x="52" y="23" text-anchor="middle">Origen</text>
-              </g>
-              <g class="hg-label" transform="translate(333 114)">
-                <rect width="104" height="36" rx="18"/>
-                <text x="52" y="23" text-anchor="middle">Destino</text>
-              </g>
-            </svg>
           </div>
 
         </div>
@@ -372,15 +298,18 @@
       <div class="container">
         <div class="row gy-5 gx-lg-5 align-items-center">
 
-          <!-- Pilares -->
-          <div class="col-lg-6">
+          <!-- Encabezado -->
+          <div class="col-lg-5">
             <p class="eyebrow">Por qué elegirnos</p>
             <h2 class="section-title" id="why-title">Respaldo, cumplimiento y cercanía en cada servicio</h2>
             <p class="section-lead">
               Nuestro compromiso es que tu carga llegue a destino de forma segura y oportuna, con la
               tranquilidad de contar con un socio logístico confiable.
             </p>
+          </div>
 
+          <!-- Pilares -->
+          <div class="col-lg-7">
             <ul class="pillars">
               <li class="pillar">
                 <span class="pillar-icon" aria-hidden="true"><i class="bi bi-award"></i></span>
@@ -413,37 +342,6 @@
             </ul>
           </div>
 
-          <!-- Indicadores.
-               ⚠️ CIFRAS REFERENCIALES: reemplazar por datos reales de la empresa antes de publicar. -->
-          <div class="col-lg-6">
-            <div class="row g-3 g-md-4 stats">
-              <div class="col-6">
-                <div class="stat">
-                  <p class="stat-value"><span class="stat-sign">+</span>10</p>
-                  <p class="stat-label">Años de experiencia</p>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="stat">
-                  <p class="stat-value"><span class="stat-sign">+</span>250</p>
-                  <p class="stat-label">Clientes satisfechos</p>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="stat">
-                  <p class="stat-value"><span class="stat-sign">+</span>5.000</p>
-                  <p class="stat-label">Operaciones exitosas</p>
-                </div>
-              </div>
-              <div class="col-6">
-                <div class="stat">
-                  <p class="stat-value">24/7</p>
-                  <p class="stat-label">Seguimiento y soporte</p>
-                </div>
-              </div>
-            </div>
-          </div>
-
         </div>
       </div>
     </section>
@@ -466,12 +364,12 @@
 
           <!-- Botón principal de contacto: abre el cliente de correo con el asunto prellenado -->
           <a class="btn btn-dv-primary btn-lg contact-btn"
-             href="mailto:peter@admin.cl?subject=Solicitud%20de%20informaci%C3%B3n%20-%20DOVIMAR%20Logistics">
+             href="mailto:vdonoso@dovimar.cl?subject=Solicitud%20de%20informaci%C3%B3n%20-%20DOVIMAR%20Logistics">
             <i class="bi bi-envelope" aria-hidden="true"></i> Escríbenos un correo
           </a>
 
           <p class="contact-alt">
-            O escríbenos directamente a <a href="mailto:peter@admin.cl">peter@admin.cl</a>
+            O escríbenos directamente a <a href="mailto:vdonoso@dovimar.cl">vdonoso@dovimar.cl</a>
           </p>
 
           <!-- Líneas onduladas decorativas -->
@@ -503,11 +401,11 @@
             necesidades de cada cliente.
           </p>
           <!-- Reemplazar los href="#" por las URL reales de cada perfil -->
-          <ul class="social" aria-label="Redes sociales">
+          <!-- <ul class="social" aria-label="Redes sociales">
             <li><a href="#" aria-label="LinkedIn de DOVIMAR Logistics"><i class="bi bi-linkedin" aria-hidden="true"></i></a></li>
             <li><a href="#" aria-label="Instagram de DOVIMAR Logistics"><i class="bi bi-instagram" aria-hidden="true"></i></a></li>
             <li><a href="#" aria-label="Facebook de DOVIMAR Logistics"><i class="bi bi-facebook" aria-hidden="true"></i></a></li>
-          </ul>
+          </ul> -->
         </div>
 
         <!-- Enlaces de interés -->
@@ -540,7 +438,7 @@
           <h2 class="footer-heading">Contacto</h2>
           <p class="footer-contact">
             <i class="bi bi-envelope" aria-hidden="true"></i>
-            <a href="mailto:peter@admin.cl">peter@admin.cl</a>
+            <a href="mailto:vdonoso@dovimar.cl">vdonoso@dovimar.cl</a>
           </p>
           <p class="footer-note">Escríbenos y te responderemos a la brevedad.</p>
           <a class="btn btn-dv-outline-light btn-sm" href="#contacto">Contáctanos</a>
@@ -602,7 +500,7 @@
           <h3>Servicios externos</h3>
           <p>Para mostrar tipografías y estilos, el sitio carga recursos desde Google Fonts y jsDelivr.</p>
           <h3>Tus derechos</h3>
-          <p>Puedes solicitar el acceso, la rectificación o la eliminación de tus datos escribiéndonos a <a href="mailto:peter@admin.cl">peter@admin.cl</a>.</p>
+          <p>Puedes solicitar el acceso, la rectificación o la eliminación de tus datos escribiéndonos a <a href="mailto:vdonoso@dovimar.cl">vdonoso@dovimar.cl</a>.</p>
         </div>
         <div class="modal-footer">
           <button type="button" class="btn btn-dv-primary" data-bs-dismiss="modal">Entendido</button>
